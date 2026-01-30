@@ -33,11 +33,9 @@ I'm interested in **Machine Learning** and **Data Science**
 
 ---
 
-### 📊 Top Languages
+## 📊 Top Languages
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fedkit&layout=compact&theme=radical"/>
-</p>
+![Топ языков](https://github-readme-stats.vercel.app/api/top-langs/?username=yakovlevanton&layout=compact&theme=radical)
 
 
 ---

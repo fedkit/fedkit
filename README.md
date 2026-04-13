@@ -35,8 +35,8 @@ I'm interested in **Machine Learning** and **Data Science**
 
 ## 📊 GitHub Stats
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fedkit&theme=transparent)  
-![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fedkit&theme=transparent)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fedkit&theme=github_dark)  
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fedkit&theme=github_dark)
 
 ---
 

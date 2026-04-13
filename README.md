@@ -18,7 +18,7 @@ I'm interested in **Machine Learning** and **Data Science**
 
 ---
 
-### 🛠️ Technologies and tools
+## 🛠️ Technologies and tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -33,14 +33,14 @@ I'm interested in **Machine Learning** and **Data Science**
 
 ---
 
-## 📊 Top Languages
+## 📊 GitHub Stats
 
-![Топ языков](https://github-readme-stats.vercel.app/api/top-langs/?username=yakovlevanton&layout=compact&theme=radical)
-
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fedkit&theme=transparent)  
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fedkit&theme=transparent)
 
 ---
 
-### 🚀 Check out my projects
+## 🚀 Check out my projects
 
 - [Human Segmentation](https://github.com/fedkit/course_work) — U-Net / ResNet101 image segmentation  
 - [Bank Churn Prediction Service](https://github.com/fedkit/Bank_Churn_Prediction_Service) — ML service for predicting customer churn in banks
